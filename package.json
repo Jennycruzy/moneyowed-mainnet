@@ -1,0 +1,10 @@
+{
+  "name": "moneyowed-mainnet",
+  "version": "1.0.0",
+  "description": "Every MONEY OWED mainnet transaction, rechecked from public sources",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "recheck": "node scripts/recheck.mjs" },
+  "dependencies": { "moneyowed": "github:Jennycruzy/moneyowed#build" },
+  "engines": { "node": ">=22" }
+}
