@@ -2,6 +2,8 @@
 
 Every mainnet transaction [MONEY OWED](https://github.com/Jennycruzy/moneyowed) has made, with real USDC on Solana and Base, and one command that rechecks all of them from public sources. No key, no account.
 
+**Page:** https://moneyowed.vercel.app/mainnet
+
 MONEY OWED tells a company whether a vendor broke its uptime promise (SLA), what credit it is owed, and the last day to claim it. On mainnet it sells that check to agents for USDC over x402, reads vendor bills paid in USDC straight from the chain, and writes each result's fingerprint to Solana so anyone can prove later what it said and when.
 
 ## Recheck everything (about a minute)
